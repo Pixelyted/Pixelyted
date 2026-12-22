@@ -12,6 +12,11 @@
 ➤ <a href="https://github.com/Pixelyted/scientific-calculator"><b>scientific-calculator</b></a> · <code>Python</code>
 
 Scientific calculator with a desktop window: calculus, complex numbers and unit-aware trig, in Python and Tkinter.
+
+<p align="center">
+  <a href="https://github.com/Pixelyted/scientific-calculator"><img src="https://raw.githubusercontent.com/Pixelyted/scientific-calculator/main/docs/screenshots/integral.png" width="49%" alt="Screenshot of scientific-calculator: integral"></a>
+  <a href="https://github.com/Pixelyted/scientific-calculator"><img src="https://raw.githubusercontent.com/Pixelyted/scientific-calculator/main/docs/screenshots/calculation.png" width="49%" alt="Screenshot of scientific-calculator: calculation"></a>
+</p>
 <!-- current:end -->
 
 <h3 align="center"><img src="assets/title-projects.svg" width="100%" alt="Other projects"></h3>
