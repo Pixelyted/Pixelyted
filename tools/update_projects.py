@@ -9,7 +9,7 @@ import html, json, os, re, urllib.error, urllib.request
 from pathlib import Path
 
 USER = "Pixelyted"
-HIDE = {"Pixelyted", "personal-project"}      # repos that should never be listed
+HIDE = {"Pixelyted"} # repos that should never be listed
 MAX_OTHERS = 8
 # Used only while a repo has no description on GitHub.
 FALLBACK = {

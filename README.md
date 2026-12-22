@@ -9,19 +9,15 @@
 <h3 align="center"><img src="assets/title-current.svg" width="100%" alt="Currently working on"></h3>
 
 <!-- current:start -->
-➤ <a href="https://github.com/Pixelyted/every-tracker-u-need-well-i-think"><b>every-tracker-u-need-well-i-think</b></a> · <code>JavaScript</code>
+➤ <a href="https://github.com/Pixelyted/scientific-calculator"><b>scientific-calculator</b></a> · <code>Python</code>
 
-A schedule maker for Fedora with a pixel-dungeon look. It also tracks deadlines, habits and a budget, and can sync with Google Calendar.
-
-<p align="center">
-  <a href="https://github.com/Pixelyted/every-tracker-u-need-well-i-think"><img src="https://raw.githubusercontent.com/Pixelyted/every-tracker-u-need-well-i-think/main/docs/screenshots/week.png" width="49%" alt="Screenshot of every-tracker-u-need-well-i-think: week"></a>
-  <a href="https://github.com/Pixelyted/every-tracker-u-need-well-i-think"><img src="https://raw.githubusercontent.com/Pixelyted/every-tracker-u-need-well-i-think/main/docs/screenshots/treasury.png" width="49%" alt="Screenshot of every-tracker-u-need-well-i-think: treasury"></a>
-</p>
+Scientific calculator with a desktop window: calculus, complex numbers and unit-aware trig, in Python and Tkinter.
 <!-- current:end -->
 
 <h3 align="center"><img src="assets/title-projects.svg" width="100%" alt="Other projects"></h3>
 
 <!-- projects:start -->
+- <a href="https://github.com/Pixelyted/every-tracker-u-need-well-i-think"><b>every-tracker-u-need-well-i-think</b></a> · <code>JavaScript</code><br>A schedule maker for Fedora with a pixel-dungeon look. It also tracks deadlines, habits and a budget, and can sync with Google Calendar.
 - <a href="https://github.com/Pixelyted/d20-and-d6-dnd-stat-and-stuff"><b>d20-and-d6-dnd-stat-and-stuff</b></a> · <code>Python</code><br>A small dice roller for D&amp;D. It rolls a d20, a d6 or a full set of character stats.
 <!-- projects:end -->
 
